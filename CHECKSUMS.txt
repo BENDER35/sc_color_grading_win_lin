@@ -1,0 +1,5 @@
+# SHA256 de los artefactos de la release v1.0.0
+# SHA256 of the v1.0.0 release assets
+#------------------------------------------------------------
+5b251a6ee01d85ac0355203449a56048d0538c642b0e34b231c6e7c794b043b6  sc_color_grading_win_lin_v1.0.0.zip
+f75befa69d520df0d1ad078897fcb37576169ee33973fd56052dcebe00fc7cfc  install_color_grading.ps1
